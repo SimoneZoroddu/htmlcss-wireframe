@@ -2,7 +2,7 @@
 padding: 0;
 box-sizing: border-box;}
 
-#body   {width: 512px;}
+body   {width: 512px;}
 
 #header     {
     padding: 4px 8px;
@@ -13,7 +13,6 @@ hr      {
     border: solid black;
     border-width: 1px;
 }
-
 main        {
     margin-top: 6px;
     margin-right: 20px;
@@ -27,4 +26,6 @@ main        {
     border: 2px 2px;
     margin: 1em 1em;
 }
-
+#footer     {
+    margin: 10px 20px;
+}
